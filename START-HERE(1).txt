@@ -1,0 +1,26 @@
+AURELLE WEBSITE — START HERE
+
+Files:
+- index.html: home page and product preview
+- styles.css: complete responsive styling
+- app.js: product filters and shopping bag preview
+- about.html: brand story
+- contact.html: contact page placeholder
+
+IMPORTANT:
+This is a front-end launch preview, not a live ecommerce checkout.
+The sample products and prices are placeholders. Confirm actual products, variants,
+stock, print costs and retail prices in Printrove before publishing products.
+
+The shopping bag works in the browser as a preview, but checkout does not take payment.
+Before accepting real orders, you still need:
+1. Confirm Printrove plan/features and available fulfilment balance.
+2. Build a secure server-side connection to Printrove's Custom API.
+3. Never put Printrove access/refresh tokens in HTML or JavaScript.
+4. Set up a payment gateway and decide prepaid/COD availability.
+5. Add shipping, returns, privacy, terms and contact details.
+6. Test a complete order flow before launch.
+
+To preview on a phone:
+Open index.html in a browser. For a public website, upload all five files to a static host
+such as GitHub Pages. Keep the filenames and folder structure unchanged.
